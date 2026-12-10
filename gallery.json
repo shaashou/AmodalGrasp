@@ -1,0 +1,278 @@
+{
+  "defaultScene": "s050",
+  "scenes": [
+    {
+      "id": "s050",
+      "title": "Scene 050",
+      "dataset": "YCB-V",
+      "objects": 5,
+      "src": "static/scenes/s050/scene.glb.gz",
+      "rgb": "static/scenes/s050/rgb.webp",
+      "bytes": 59093697,
+      "uncompressedBytes": 85018232,
+      "defaultOrbit": null,
+      "cameraToViewer": [
+        [
+          -0.7041101055722733,
+          0.2828112855203767,
+          -0.6513422571991735,
+          -0.6308159067012502
+        ],
+        [
+          -0.09196694222384567,
+          0.8732208931799857,
+          0.47856802364130413,
+          0.4664120267179138
+        ],
+        [
+          0.7041101055722735,
+          0.3968665373853784,
+          -0.5888343661291705,
+          -0.5222930007879154
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "displayNote": "Five objects around a partly occluded soup can. This view retains the previously refined box corners and scene geometry, with native generated appearance."
+    },
+    {
+      "id": "s054",
+      "title": "Scene 054",
+      "dataset": "YCB-V",
+      "objects": 5,
+      "src": "static/scenes/s054/scene.glb.gz",
+      "rgb": "static/scenes/s054/rgb.webp",
+      "bytes": 43373254,
+      "uncompressedBytes": 83437708,
+      "defaultOrbit": null,
+      "cameraToViewer": [
+        [
+          -0.7068746798209132,
+          0.4271565268569356,
+          -0.5637956088793188,
+          -0.8376329972725782
+        ],
+        [
+          0.0256197981288464,
+          0.8120043004201766,
+          0.5830888800542992,
+          0.6291447833427442
+        ],
+        [
+          0.7068746798209135,
+          0.39772643571009936,
+          -0.5849289438602108,
+          -0.3973880830854051
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "displayNote": "A drill, spring clamp, and three packages. This view retains the previously corrected clamp completion; the other objects and original measured points are unchanged."
+    },
+    {
+      "id": "s056",
+      "title": "Scene 056",
+      "dataset": "YCB-V",
+      "objects": 4,
+      "src": "static/scenes/s056/scene.glb.gz",
+      "rgb": "static/scenes/s056/rgb.webp",
+      "bytes": 39852714,
+      "uncompressedBytes": 75038564,
+      "defaultOrbit": {
+        "target_m": [
+          -0.033105162675540145,
+          0.11395597241191643,
+          -0.02758053967731533
+        ],
+        "theta_deg": 2.555350085409143,
+        "phi_deg": 69.00422847342274,
+        "radius_m": 0.8040164102439724,
+        "camera_orbit": "2.55535009deg 69.00422847deg 0.80401641m",
+        "camera_target": "-0.03310516m 0.11395597m -0.02758054m",
+        "fit": "Frozen complete-mesh bounds only; original point outliers are retained, not used for framing."
+      },
+      "cameraToViewer": [
+        [
+          0.9999893000592541,
+          -0.004279149310068433,
+          -0.0017574550307567981,
+          0.000361525903365349
+        ],
+        [
+          0.0046259882190718485,
+          0.9250139258424065,
+          0.3799050371219309,
+          0.40203428806709385
+        ],
+        [
+          0,
+          -0.37990910212681245,
+          0.9250238235425069,
+          0.7223082872473444
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "displayNote": "A partly occluded banana in a four-object scene. The banana has a manually refined display arc, rounded section and end transitions. Original observations, other objects and recorded grasp trials are unchanged."
+    },
+    {
+      "id": "s048",
+      "title": "Scene 048",
+      "dataset": "YCB-V",
+      "objects": 5,
+      "src": "static/scenes/s048/scene.glb.gz",
+      "rgb": "static/scenes/s048/rgb.webp",
+      "bytes": 36464334,
+      "uncompressedBytes": 69014040,
+      "defaultOrbit": {
+        "theta_deg": -1.2053704251532253,
+        "phi_deg": 73.02808717405244,
+        "radius_m": 0.9038135595370478,
+        "target_m": [
+          0.011187108094946815,
+          0.10185387260445079,
+          -0.06505703646637473
+        ],
+        "camera_orbit": "-1.20537043deg 73.02808717deg 0.90381356m",
+        "camera_target": "0.01118711m 0.10185387m -0.06505704m"
+      },
+      "cameraToViewer": [
+        [
+          0.9999858292470468,
+          -0.005081159103715432,
+          -0.0015884354751757237,
+          -0.006997588676342009
+        ],
+        [
+          0.0053236552382800815,
+          0.9544357912828724,
+          0.29836886401422813,
+          0.36567964995826363
+        ],
+        [
+          2.168404344971009e-19,
+          -0.2983730921856053,
+          0.9544493165483435,
+          0.7992023148917817
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "displayNote": "A red mug stacked on a blue can, a small can, and two clamps. The restored grip has a rounded section and continuous hinge transition guided by the input image, with display colors transferred around its surface from the original generated grip. Cup-can geometry, other objects and original observations are unchanged. Raw outputs and all previous display copies remain archived."
+    },
+    {
+      "id": "s059",
+      "title": "Scene 059",
+      "dataset": "YCB-V",
+      "objects": 6,
+      "src": "static/scenes/s059/scene.glb.gz",
+      "rgb": "static/scenes/s059/rgb.webp",
+      "bytes": 44876048,
+      "uncompressedBytes": 84224792,
+      "defaultOrbit": {
+        "target_m": [
+          0.023056119570986723,
+          0.09849784497468106,
+          -0.03569385200880215
+        ],
+        "theta_deg": 2.6247957226220344,
+        "phi_deg": 61.63888046940627,
+        "radius_m": 0.9051293687130888,
+        "camera_orbit": "2.6247957226220344deg 61.63888046940627deg 0.9051293687130888m",
+        "camera_target": "0.023056119570986723m 0.09849784497468106m -0.03569385200880215m"
+      },
+      "cameraToViewer": [
+        [
+          0.9999888354922857,
+          0.004138964878790954,
+          0.002279881688702068,
+          0.05953151742505598
+        ],
+        [
+          -0.004725345572796133,
+          0.8758975625218688,
+          0.48247396932629116,
+          0.5284588937610077
+        ],
+        [
+          -4.336808689942018e-19,
+          -0.48247935597078284,
+          0.875907341596141,
+          0.7599582176704667
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "displayNote": "Six objects around a partly occluded can."
+    },
+    {
+      "id": "scdemo-sixobjects",
+      "title": "Pitcher and Five Bowls",
+      "dataset": "RGB-D Examples",
+      "objects": 6,
+      "src": "static/scenes/scdemo-sixobjects/scene.glb.gz",
+      "rgb": "static/scenes/scdemo-sixobjects/rgb.webp",
+      "bytes": 79343232,
+      "uncompressedBytes": 143423436,
+      "defaultOrbit": {
+        "theta_deg": -3.995495346128224,
+        "phi_deg": 71.39256629206926,
+        "radius_m": 1.0394007104143126,
+        "target_m": [
+          0.04031362516408006,
+          0.11873902848488894,
+          -0.12748348555189976
+        ],
+        "camera_orbit": "-3.99549535deg 71.39256629deg 1.03940071m",
+        "camera_target": "0.04031363m 0.11873903m -0.12748349m"
+      },
+      "cameraToViewer": [
+        [
+          0.9999999923771746,
+          -0.00011614460012323515,
+          -0.00004190563845872037,
+          -0.009316935476978087
+        ],
+        [
+          0.00012347327918387518,
+          0.9406456198909544,
+          0.33939033948288955,
+          0.3585519857566771
+        ],
+        [
+          6.776263578034403e-21,
+          -0.33939034207000285,
+          0.9406456270613317,
+          0.5830693985711392
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "displayNote": "One pitcher and five bowls reconstructed from a single RGB-D observation. The rear olive bowl is levelled and the yellow bowl is size-calibrated in a separate display copy. Native generated appearance is retained: a Gaussian-baked UV texture for the front cyan bowl and native vertex colors for the other five objects. Original measured points and raw generated meshes remain unchanged. This scene has not undergone grasp evaluation."
+    }
+  ]
+}

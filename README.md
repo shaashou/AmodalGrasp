@@ -1,39 +1,9 @@
-# AmodalGrasp — website workspace
+# AmodalGrasp
 
-This repository starts from the [SceneComplete project website](https://github.com/scenecomplete/scenecomplete.github.io).
-It is a website template/workspace for AmodalGrasp; the original SceneComplete text, figures, videos, paper, and 3D assets are currently retained as placeholders and are **not AmodalGrasp results**.
+Completion-Consistent Open-Vocabulary Grasping from a Single RGB-D View.
 
-## Current state
+This repository hosts the project website. Publish the root of `main` with GitHub Pages. To preview it locally, run `python -m http.server 8890 --bind 127.0.0.1` and open `http://127.0.0.1:8890/`.
 
-- Original page layout and example assets copied from the upstream `main` branch on 2026-11-25.
-- Original MIT license and LERF template attribution retained.
-- Upstream ClustrMaps visitor-tracking identifier removed.
-- GitHub Pages is intentionally not enabled yet. Replace the project content before publishing.
+The interactive gallery displays six reconstructed scenes. The grasping media are recorded simulations. The white-bottle selection clip is a qualitative example: a selected rank-six single-completion grasp shown with a gripper close-up, alongside the first-ranked multiple-completion grasp. Both lift and hold; their peak target-to-gripper displacement from lift to trial end was 42.8 mm and 4.5 mm, respectively, with the same candidate pool and 2F-85 control. This is not a paired first-choice benchmark. The interactive scene assets are display copies and are not the geometry used for grasp evaluation.
 
-## Files to replace
-
-| File or folder | Content |
-| --- | --- |
-| `index.html` | Title, authors, affiliations, abstract, links, captions and citation |
-| `script.js` | Scene navigation and interactive viewer behavior |
-| `style.css` | Page styling |
-| `static/3d/` | Interactive scene meshes |
-| `static/images/` | Figures, thumbnails and videos |
-| `static/paper/` | Paper PDF |
-
-Keep each example's attribution until it is replaced. Do not present the upstream scientific results as AmodalGrasp results.
-
-## Local preview
-
-From this directory, run:
-
-```sh
-python -m http.server 8876 --bind 127.0.0.1
-```
-
-Then open <http://127.0.0.1:8876/>. Some fonts, scripts and the model-viewer runtime are loaded from the original external services, so this is not a fully offline bundle.
-
-## Credits
-
-Source: [SceneComplete](https://scenecomplete.github.io/), copyright (c) 2024 scenecomplete, under the retained [MIT license](LICENSE).
-The upstream page credits [LERF's website](https://www.lerf.io/) as its layout source. Its existing footer attribution has been preserved.
+Site layout adapted from [SceneComplete](https://scenecomplete.github.io/) and [LERF](https://www.lerf.io/). The original template's legacy assets remain in the repository and are not presented as AmodalGrasp results. See [template license](SCENECOMPLETE-LICENSE.txt) and [viewer license](static/vendor/LICENSE.model-viewer).
